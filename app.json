@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "املاک رامش",
+    "slug": "ramesh-estate",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/app-icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ir.amlakramesh.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/app-icon-android.png",
+        "backgroundColor": "#000000"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "ir.amlakramesh.app",
+      "versionCode": 1
+    },
+    "web": {
+      "favicon": "./assets/app-favicon.png"
+    },
+    "plugins": [
+      "expo-video",
+      "expo-status-bar",
+      "expo-audio"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "af570b2d-b44a-4662-bf76-cef6fc8288b2"
+      }
+    },
+    "scheme": "ramesh-estate"
+  }
+}
